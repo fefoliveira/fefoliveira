@@ -15,12 +15,12 @@
   <a href="https://github.com/fefoliveira"><img
     width="462"
     align="center"
-    src="https://github-readme-stats-sigma-five.vercel.app/api?username=fefoliveira&show_icons=true&count_private=true&include_all_commits=true&theme=merko&hide_border=true"
+    src="assets/github-stats.svg"
     alt="Fernando's GitHub statistics"
   ></a>&nbsp;<a href="https://github.com/fefoliveira"><img
     width="376"
     align="center"
-    src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=fefoliveira&layout=compact&langs_count=12&theme=merko&hide_border=true"
+    src="assets/top-langs.svg"
     alt="Fernando's most used languages"
   ></a>
 </p>
